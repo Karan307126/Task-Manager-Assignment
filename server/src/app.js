@@ -4,7 +4,6 @@ import helmet from "helmet";
 import morgan from "morgan";
 
 import healthRoutes from "./routes/healthRoutes.js";
-import testRoutes from "./routes/testRoutes.js";
 import authRoutes from "./routes/authRoutes.js";
 import taskRoutes from "./routes/taskRoutes.js";
 
@@ -24,7 +23,6 @@ app.use(express.json());
 app.use(express.urlencoded({ extended: true }));
 
 app.use("/api/health", healthRoutes);
-app.use("/api/test", testRoutes);
 app.use("/api/auth", authRoutes);
 app.use("/api/tasks", taskRoutes);
 
